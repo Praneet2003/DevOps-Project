@@ -1,3 +1,4 @@
-render-demo/myenv/
+render-demo/
+myenv/
 __pycache__/
 .ipynb_checkpoints/
